@@ -1,0 +1,14 @@
+{
+  "name": "מודה אני — שעון מעורר",
+  "short_name": "מודה אני",
+  "description": "שעון מעורר עם תפילת מודה אני",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./modeh-ani.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
+
